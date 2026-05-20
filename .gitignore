@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Local env / secrets
+.env
+.env.*
+!.env.example
+
+# Local browser/session state - contains login cookies if used
+.x-reply-agent/
+chromium-profile/
+x-chromium-profile/
+*.sqlite
+*.db
+*.log
+
+# Runtime state
+state/
+logs/
+x_hot_posts_seen.json
+x_hot_posts_status.json
+x_autoreplies_posted.json

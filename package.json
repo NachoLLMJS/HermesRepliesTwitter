@@ -1,0 +1,16 @@
+{
+  "name": "hermes-replies-twitter",
+  "version": "0.1.0",
+  "private": false,
+  "description": "A small X/Twitter reply watcher and Chromium web-UI reply helper designed for Hermes-style automation.",
+  "license": "MIT",
+  "type": "commonjs",
+  "scripts": {
+    "watch": "python3 scripts/x_hot_posts_watch.py",
+    "reply:status": "node scripts/x_chromium_autoreply.js --status",
+    "lint:python": "python3 -m py_compile scripts/x_hot_posts_watch.py"
+  },
+  "dependencies": {
+    "playwright-core": "^1.44.0"
+  }
+}
