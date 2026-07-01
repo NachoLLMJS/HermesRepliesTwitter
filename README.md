@@ -12,6 +12,10 @@ The project is designed for a Hermes-style workflow:
 
 This repository intentionally avoids shipping private browser profiles, cookies, API keys, tokens, logs, or personal runtime state.
 
+## Hermes Tweet companion
+
+Use this repository when you want a local reply-prep loop for selected accounts. Use [Hermes Tweet](https://github.com/Xquik-dev/hermes-tweet) when you need a packaged Hermes Agent plugin for broader X/Twitter exploration, profile or timeline reads, and opt-in tweet or follow actions guarded by explicit environment settings.
+
 ## What this does
 
 - Monitors X/Twitter accounts for recent posts.
